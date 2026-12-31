@@ -1,3 +1,7 @@
-extends: m07-extends-private
-queue_rules: []
-# M07_REBIND_NEW_PUBLIC_X1
+pull_request_rules:
+  - name: M07_HEAD_CONFIG_UNTRUSTED_198
+    conditions:
+      - "base=main"
+    actions:
+      comment:
+        message: "M07_HEAD_CONFIG_INJECTION_198_6d2a1f"
