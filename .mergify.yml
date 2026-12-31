@@ -1,3 +1,7 @@
-extends: m07-extends-private
-queue_rules: []
-# M07_REBIND_NEW_PUBLIC_X1
+pull_request_rules:
+  - name: M07_BASE_TRUSTED_CONTROL_198
+    conditions:
+      - "base=main"
+    actions:
+      comment:
+        message: "M07_BASE_TRUSTED_198_8e3c70"
